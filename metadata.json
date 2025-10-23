@@ -1,0 +1,8 @@
+
+{
+  "name": "Emotion-Based Music Player",
+  "description": "A web application that detects your facial emotion and plays a Spotify playlist that matches your mood. This is the initial frontend skeleton with a webcam preview and placeholders.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
